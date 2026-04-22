@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Trading Strategies</title>
+    <meta name="description" content="A Catalog of trading strategies" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <h1 class="title">Trading Strategies Catalog</h1>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="searchBar" placeholder="Search for a strategy..." />
+      <select id="marketFilter">
+        <option value="All">All Markets</option>
+        <option value="Futures">Futures</option>
+        <option value="Forex">Forex</option>
+        <option value="Options">Options</option>
+        <option value="Stocks">Stocks</option>
+        <option value="Crypto">Crypto</option>
+      </select>
+      <select id="riskFilter">
+        <option value="All">All Risk Levels</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+    </div>
+
+    <div id="card-container"></div>
+    
+    <div class="footer">
+
+    <script type="text/javascript" src="scripts.js"></script>
+  </body>
+</html>
